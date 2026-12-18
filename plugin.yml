@@ -1,0 +1,9 @@
+name: Combate
+main: com.combate.CombatePlugin
+version: '${project.version}'
+api-version: '26.3'
+description: Sistema de combate (combat log) com contagem na tela
+permissions:
+  combate.bypass:
+    description: Permite usar comandos durante o combate
+    default: false
